@@ -3,12 +3,13 @@ import { getAuth } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-auth
 import { getFirestore } from "https://www.gstatic.com/firebasejs/13.5.1/firebase-firestore.js";
 
 const firebaseConfig = {
-  apiKey: "YOUR_API_KEY",
-  authDomain: "YOUR_PROJECT_ID.firebaseapp.com",
-  projectId: "YOUR_PROJECT_ID",
-  storageBucket: "YOUR_PROJECT_ID.firebasestorage.app",
-  messagingSenderId: "YOUR_MESSAGING_SENDER_ID",
-  appId: "YOUR_APP_ID"
+  apiKey: "AIzaSyAXfWhoFekizCrUMpCJ8J6WIbPqYxgLE8Y",
+  authDomain: "itu-lms-a1600.firebaseapp.com",
+  projectId: "itu-lms-a1600",
+  storageBucket: "itu-lms-a1600.firebasestorage.app",
+  messagingSenderId: "293955514357",
+  appId: "1:293955514357:web:3d0a76c20bb4f7b00c3abc",
+  measurementId: "G-QSBRRE2G7J"
 };
 
 const app = initializeApp(firebaseConfig);
